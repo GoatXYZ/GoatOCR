@@ -1,0 +1,2 @@
+"""GoatOCR API package."""
+
